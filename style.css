@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  width: 100%;
+  font-family: "Roboto Condensed", sans-serif;
+  background: linear-gradient(to right, #061332, #0d0e29, #0f031a);
+  color: white;
+}
+.body {
+  width: 100vw;
+}
+
+.nav-bar {
+  width: 100%;
+  height: 8%;
+  background-color: #000000;
+  position: relative;
+}
+.nav-elemant {
+  color: #ffffff;
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+}
+.nav-elemant h4 {
+  font-size: 1.5rem;
+}
+
+.head {
+  width: 100%;
+  margin-top: 25%;
+}
+.top-head {
+  text-align: center;
+  padding: 2rem;
+}
+.top-head h1 {
+  font-size: 3rem;
+}
+.top-head h1 span {
+  text-decoration: underline rgb(255, 5, 5);
+  text-underline-offset: 1.2rem;
+  text-decoration-thickness: 3px;
+}
+.top-head p {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  opacity: 0.9;
+  line-height: 1.7;
+}
+.head-bottom {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  width: 100%;
+}
+.head-bottom form {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.head-bottom input {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 0.1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  width: 85%;
+  height: 1.9rem;
+  border-radius: 5px;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.head-bottom input::placeholder {
+  color: #ffffff;
+  opacity: 0.5;
+}
+
+.head-bottom button {
+  width: 85%;
+  height: 2.1rem;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.mid {
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+.card {
+  background-color: rgba(255, 194, 194, 0.1);
+  border: 0.1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 1rem;
+  height: 12rem;
+  margin: 2rem;
+}
+.card img {
+  margin-bottom: 1rem;
+}
+.card h4 {
+  margin-bottom: 1rem;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.data {
+  text-align: center;
+}
+
+.bottom-last {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 10%;
+}
+.bottom-last button {
+  font-weight: 500;
+  font-size: 0.8rem;
+  width: 45%;
+  height: 2.2rem;
+  border-radius: 5px;
+  color: white;
+  background: linear-gradient(to right, #377cff, #9815fb);
+}
+.footer {
+  /* height: 10%; */
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  /* justify-content: space-between; */
+}
+.foot-right {
+  font-size: smaller;
+  display: flex;
+  text-align: center;
+  gap: 2.5rem;
+  padding: 1rem;
+}
+
+/* responsive */
+/* responsive */
+/* responsive */
+/* responsive */
+/* responsive */
+/* responsive */
+/* responsive */
+
+@media (min-width: 1020px) {
+  .nav-bar {
+    height: 10%;
+  }
+
+  .nav-elemant {
+    left: 5%;
+  }
+
+  .head {
+    margin-top: 5%;
+  }
+  .top-head {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .top-head h1 {
+    font-size: 6rem;
+  }
+  .top-head p {
+    opacity: 0.7;
+    font-size: 1.2rem;
+    width: 40%;
+    margin-top: 1rem;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+  }
+  .head-bottom form {
+    flex-direction: row;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .head-bottom input {
+    width: 17%;
+  }
+  .head-bottom button {
+    width: 8%;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .mid {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+  }
+  .card {
+    width: 20rem;
+  }
+  .bottom {
+    margin-top: 3rem;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8rem;
+  }
+  .bottom-last {
+    padding-top: 20px;
+    gap: 2rem;
+  }
+  .bottom-last h1 {
+    font-size: 2.5rem;
+  }
+  .bottom-last p {
+    font-size: 0.8rem;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+  }
+  .bottom-last button {
+    width: 17%;
+  }
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem;
+  }
+}
